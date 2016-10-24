@@ -5,3 +5,9 @@ Cosas que podéis encontrar en esta wiki
 
 Para los admins:
 * Docker: Es la herramienta que utilizaremos para virtualizar la bWAPP y el SQLMap.
+
+Para no tener que ejecutar los comandos de Docker cada vez, podemos hacer un alias de los programas anteriormente mencionados en el archivo `.bashrc` o en `.bash_aliases`
+```
+alias bwapp="docker run -d -p 80:80 raesene/bwapp"
+alias sqlmap="doker run sqlmap"
+``` 

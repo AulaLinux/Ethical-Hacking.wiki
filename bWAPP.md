@@ -127,4 +127,5 @@ drop database;
 ```
 Hay muchas variantes de esta vulnerabilidad y existen varios vectores de ataque, cualquiera que haga una
 petición directa a la BD.
+
 Este tipo de vulnerabilidad efectivamente se corrige saneando los datos de entrada de la BD, estableciendo una polı́tica de permisos estricta y consistente o utilizando ORMs, aunque lo más aconsejable serı́a hacer una combinación de todos estos mecanismos.

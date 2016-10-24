@@ -93,17 +93,19 @@ El ataque consiste en insertar una porción de una query maliciosa en SQL sobre 
 usuario introduce esa porción en una query legı́tima y como consecuencia el sistema de gestión de la base de
 datos la ejecuta, a este proceso se la denomina una inyección SQL o SQL Injection.
 
-En un ataque exitoso de inyección SQL el atacante podrı́a tener acceso a la base de datos de la aplicación,
+En un ataque exitoso de inyección SQL el atacante podría tener acceso a la base de datos de la aplicación,
 por ejemplo una query muy popular en una base de datos es cualquier select para consultar los datos que nos
 ofrece la web
 ```
 select id, name, email from user where name = ’John’ ;
 ```
-Esta select nos devolverı́a la id, el nombre y el mail del usuario cuyo nombre es `John`. La web, por lo general,
+Esta select nos devolvería la id, el nombre y el mail del usuario cuyo nombre es `John`. La web, por lo general,
 recogerá los resultados de la select, los tratará y mostrará resultados en pantalla para interactuar con el usuario.
 
 Generalmente en el where pondremos lo que hayamos capturado de la web en un input, por ejemplo un
-campo llamado ”Nombre”, es decir ”Nombre: John”. Pongamos ahora el siguiente ejemplo:
+campo llamado ”Nombre”, es decir ”Nombre: John”. 
+
+Pongamos ahora el siguiente ejemplo:
 ```
 select id, name, email from user where name = ’O ’ Brian ’ ;
 ```
